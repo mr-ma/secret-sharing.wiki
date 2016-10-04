@@ -25,6 +25,7 @@ Secret sharing is a technique in which a dealer securely divides a secret among 
 ## Usage 
 To be added!
 
+## Citation
 You can cite Secret-Sharing-Lib using the following Bibtex entry:
 ```
 @INPROCEEDINGS{ahmadvandSOP16,
