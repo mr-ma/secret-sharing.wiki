@@ -44,6 +44,7 @@ It is triggered by the players to recover the secret and performed by the dealer
 3. Return ``f(0)`` as the secret.
 
 ## Benaloh-Leichter secret sharing scheme (Generalized access structure)
+Benaloh and Leichter in \cite{benaloh1990generalized} introduced a different approach for secret sharing using a fully customizable *access structure*. In their scheme, the sets of players who receive the shares and later reconstruct the secret can be explicitly defined. These manually defined sets, so-called *qualified subsets* form an access structure. Obviously, this scheme can handle more complex business use cases.
 
 ## Schoenmakers secret sharing scheme (PVSS)
 
