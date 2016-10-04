@@ -15,8 +15,8 @@ Secret sharing is a technique in which a dealer securely divides a secret among 
 
 3. Verifiable schemes. Beside typical sharing and reconstruction operations, these schemes provide a mathematical guarantee that the shares are consistent. In exact words, players and the dealer can verify the integrity of the shares on demand.
 
-##
-[Shamir secret sharing](/Shamir-Secret-Sharing)
+## Secret sharing schemes in details
+[Shamir secret sharing](./Shamir-Secret-Sharing)
 [Benaloh-leichter secret sharing](/Generalized-Access-Structure-(Benaloh-Leichter)-Secret-Sharing)
 [Schoenmakers verifiable secret sharing](/Schoenmakers'-Publicly-Verifiable-Secret-Sharing)
 
