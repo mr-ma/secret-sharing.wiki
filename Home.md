@@ -17,8 +17,10 @@ Secret sharing is a technique in which a dealer securely divides a secret among 
 
 ## Secret sharing schemes in details
 [Shamir secret sharing](./Shamir-Secret-Sharing)
-[Benaloh-leichter secret sharing](/Generalized-Access-Structure-(Benaloh-Leichter)-Secret-Sharing)
-[Schoenmakers verifiable secret sharing](/Schoenmakers'-Publicly-Verifiable-Secret-Sharing)
+
+[Benaloh-leichter secret sharing](./Generalized-Access-Structure-(Benaloh-Leichter)-Secret-Sharing)
+
+[Schoenmakers verifiable secret sharing](./Schoenmakers'-Publicly-Verifiable-Secret-Sharing)
 
 ## Usage 
 To be added!
