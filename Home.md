@@ -7,7 +7,7 @@ Also, as part of Schoenmakers implementation, we have implemented Chaum-Peterson
 All number theory computations are carried out using the efficient NTL (version 7.0) library.
 
 ## What is secret sharing?
-Secret sharing is a technique in which a dealer securely divides a secret among a group of players (participants). Later, the secret can only be reconstructed if an authentic subset of participants agree on providing their possessed shares, otherwise it remains incomputable. Since the seminal work of Shamir and Blakley, many secret sharing schemes have been designed.  We roughly categorize secret sharing schemes into three subcategories:
+Secret sharing is a technique in which a dealer securely divides a secret among a group of players (participants). Later, the secret can only be reconstructed if an authentic subset of participants agree on providing their possessed shares, otherwise it remains uncomputable. Since the seminal work of Shamir and Blakley, many secret sharing schemes have been designed.  We roughly categorize secret sharing schemes into three subcategories:
 
 1. Threshold schemes. This group of schemes divide a secret among n parties, and enable k, ``0< k <=n``, of them to compute the secret. Also, they are the most optimal due to the efficient execution time and short share length. However, these schemes are not so flexible in terms of handling more complex use cases. 
 
@@ -16,7 +16,7 @@ Secret sharing is a technique in which a dealer securely divides a secret among 
 3. Verifiable schemes. Beside typical sharing and reconstruction operations, these schemes provide a mathematical guarantee that the shares are consistent. In exact words, players and the dealer can verify the integrity of the shares on demand.
 
 ## Shamir secret sharing
-Shamir in \cite{shamir1979share} proposed a method for efficiently handling threshold-based secret sharing. His scheme is also known as the ``(k,n)`` scheme. It has two roles: dealer and player. Each instance of the scheme receives two parameters k, n and consists of two phases. First the so called "share generation" in which the dealer  generates $n$ shares and distributes them among the $n$ players. The latter phase, "secret reconstruction" enables any k subset of the players to compute the secret. Shamir's scheme has two main properties to maintain security:
+Shamir in \cite{shamir1979share} proposed a method for efficiently handling threshold-based secret sharing. His scheme is also known as the ``(k,n)`` scheme. It has two roles: dealer and player. Each instance of the scheme receives two parameters k, n and consists of two phases. First the so called "share generation" in which the dealer  generates ``n`` shares and distributes them among the ``n`` players. The latter phase, "secret reconstruction" enables any k subset of the players to compute the secret. Shamir's scheme has two main properties to maintain security:
 
 R1. Given ``k`` shares the secret is easily computable.
 
@@ -37,7 +37,7 @@ It is the first phase, in which the dealer takes two parameters ``n, k`` along w
 ### Secret Reconstruction
 It is triggered by the players to recover the secret and performed by the dealer using the following steps:
 
-1. Collect at least k distinct shares, $<i, D_i>, 1 \leq i \leq n$, from the players.
+1. Collect at least k distinct shares, ``<i, D_i>, 1 <= i <= n``, from the players.
 
 2. Let ``f`` be the interpolation polynomial (using Lagrange interpolation).
 
@@ -47,6 +47,7 @@ It is triggered by the players to recover the secret and performed by the dealer
 Benaloh and Leichter in \cite{benaloh1990generalized} introduced a different approach for secret sharing using a fully customizable *access structure*. In their scheme, the sets of players who receive the shares and later reconstruct the secret can be explicitly defined. These manually defined sets, so-called *qualified subsets* form an access structure. Obviously, this scheme can handle more complex business use cases.
 
 ## Schoenmakers secret sharing scheme (PVSS)
+Schoenmakers in \cite{schoenmakers1999simple} proposed a neat protocol for handling verifiable secret sharing with unique built-in features: share encryption and public verifiability. This scheme covers the integrity verification limitation of the previously reviewed schemes by using the discrete logarithm problem and zero knowledge based on the Schnorr's proof \cite{schnorr1990efficient}. 
 
 ## Usage 
 To be added!
